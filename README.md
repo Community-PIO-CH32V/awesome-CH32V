@@ -1,6 +1,6 @@
-# Awesome CH32V003
+# Awesome CH32V
 
-### Contributions Welcome! Please open a PR if you have found something cool related to CH32V boards
+### Contributions Welcome! Please open a PR if you have found something cool related to CH32V boards.
 
 The WCH QingKe CH32V003 is a $10c USD (< 1RMB) 32-bit 48Mhz RISCV micro controller (MCU) chip with 2KB SRAM and 16KB Flash. It comes in various pin packages including TSSOP20 (CH32V003F4P6) and smaller ones with less pins.
 
