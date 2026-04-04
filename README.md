@@ -32,6 +32,7 @@ You will need a programmer (the WCH-LinkE) to program it in most cases, or use a
 
 ## Cool projects
 
+- https://github.com/cnlohr/lolra - Transmit 900MHz LoRa frames surprisingly far without a radio (And other radio shenanigans using ADCs, PWMs and I2S/SPI busses) including sending other RF data using CH32V203
 - https://www.hackster.io/news/the-ch32-just-another-10-microcontroller-a4e5f894ba76 - 90% accurate voice digit recognition using Machine Learning
 - https://www.hackster.io/jithinbp/ch32v003-blinky-wedding-card-fc8f60 - Low cost wedding invites with a cheap RISC-V microcontroller that has LED POV display, RGB, IR receiver, Li-Ion and charger via USB-C
 
