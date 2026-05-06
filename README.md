@@ -41,3 +41,4 @@ You will need a programmer (the WCH-LinkE) to program it in most cases, or use a
 - https://github.com/wagiminator/CH32V003-GameConsole includes schematics and 4 simple games (Arkanoid, Tris/Tetris, Invader and Lander) using i2c OLED. uses ADC input and calibration to reduce button pins
 - https://hackaday.io/project/205032-ch32v003-mini-game-console/details (Snake, Pong, Jump Bird, Dino Run)
 - https://www.uiap.jp/uiapduino/app/tinych32pad/lite/v0dot1 - a $5 game pad being developed using the UIAPDuino devboard
+- https://www.olimex.com/Products/Retro-Computers/RVPC/open-source-hardware - a "RISC-V PC", CH32V003 board with VGA output, a buzzer and PS/2 keyboard input, with [demos available](https://github.com/OLIMEX/RVPC/tree/main/SOFTWARE) such as "Tetris", "Towers of Hanoi" and a RISC-V machine monitor (RVMON) inspired by WOZMON
